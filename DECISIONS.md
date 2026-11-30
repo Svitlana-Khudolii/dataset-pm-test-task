@@ -3,3 +3,11 @@
 | Date | Decision | Reason |
 |---|---|---|
 | 2026-11-30 | The eval clip is used only for the final measurement. Checkpoint, confidence threshold and training length are chosen on training data only. | Rule 1 of the task; prevents tuning on eval results. |
+| 2026-11-30 | The provided eval file ("wrong") is replaced. It is a top-down portrait video (9:16) with few vehicles and no distance gradient. Candidate: Pexels 32179597 as in the brief, to be confirmed visually. | Rule 4: both distance bands need data. Decision taken before any model run. |
+| 2026-11-30 | Training frames sampled at 5 fps from clips A-D (clip C not trimmed, the sky segment is under 1 s). | Neighbouring native frames are almost identical; 5 fps keeps motion and variety while cutting annotation time. |
+| 2026-11-30 | About 145 frames are selected for annotation (A 40, B 25, C 40, D 40), evenly spaced in time. | Annotation time is limited; a representative sample is reviewed instead of every frame. |
+| 2026-11-30 | Validation set is taken later from the corrected training clips (time blocks, never random frames). The eval clip is never used for validation. | Rule 1: all decisions are made on training data; time blocks avoid leakage between neighbouring frames. |
+| 2026-11-30 | v0 pre-labels: YOLO11x (COCO weights) + SAHI tiles 640 px, overlap 0.25, confidence 0.15; car/bus/truck merged into `vehicle`. | Rule 2 (labels start from a model), rule 3 (no aerial datasets). Low threshold for high recall: removing false positives is cheaper than finding missed vehicles. |
+| 2026-11-30 | Motorcycles and scooters are not labelled. | Dense scooter traffic in clip D would dominate annotation time; different object for the target task. Listed as a known limitation. |
+| 2026-11-30 | Annotation tool: CVAT Online Free instead of Label Studio Starter Cloud. | Starter Cloud trial requires an organization email. Free plan allows 3 tasks, so all training clips are in one task. |
+| 2026-11-30 | v0 is saved unchanged in `labels/v0/` before any correction. Corrections go to `labels/v1/`. | Allows counting added, removed and fixed boxes (rule 2). |
