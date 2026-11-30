@@ -11,3 +11,5 @@
 | 2026-11-30 | Motorcycles and scooters are not labelled. | Dense scooter traffic in clip D would dominate annotation time; different object for the target task. Listed as a known limitation. |
 | 2026-11-30 | Annotation tool: CVAT Online Free instead of Label Studio Starter Cloud. | Starter Cloud trial requires an organization email. Free plan allows 3 tasks, so all training clips are in one task. |
 | 2026-11-30 | v0 is saved unchanged in `labels/v0/` before any correction. Corrections go to `labels/v1/`. | Allows counting added, removed and fixed boxes (rule 2). |
+| 2026-11-30 | Pilot completed: 20 frames (5 per clip), 49.6 min in total, 2.5 min per frame on average (A 3.1, B 2.0, C 1.8, D 3.1). | Used to size the remaining annotation work. |
+| 2026-11-30 | Pilot shows that the v0 error profile depends on the scene: missed small vehicles in clip A (125 added, 1 removed), false positives and loose boxes in clips C and D (38 and 74 removed). | Guides where review effort goes and what the README reports about v0. |
