@@ -1,0 +1,1 @@
+60 human-corrected training frames (A 13, B 13, C 17, D 17), CVAT YOLO 1.1. Used for training; 48 train / 12 val.60 human-corrected training frames (A 13, B 13, C 17, D 17), CVAT YOLO 1.1. Used for training; 48 train / 12 val.
