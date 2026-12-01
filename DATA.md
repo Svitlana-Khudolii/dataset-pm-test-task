@@ -28,4 +28,8 @@
 
 **Sampling rate: 5 frames per second** for all training clips, using `ffmpeg` with the filter `-vf fps=5` and JPEG quality `-q:v 2`, run by the script `src/extract_frames.sh` (the rate is set in one place: `FPS=5`). The `fps` filter resamples every clip to 5 fps regardless of its native rate.
 
+## Reviewed frames
+
+The 60 reviewed and corrected training frames (A 13, B 13, C 17, D 17) are stored as images on Google Drive (`output/reviewed_frames/`) and are not in the repository because of their size. Their names are listed in `logs/reviewed_frames.csv`. The remaining 85 selected frames were not reviewed and are not used for training.
+
 Because consecutive native frames are almost identical, they add little new information while multiplying the annotation work. Sampling at 5 fps preserves scene variety while cutting the number of frames to review by roughly 5-6 times, saving annotation time.
