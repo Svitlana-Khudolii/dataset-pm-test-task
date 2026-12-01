@@ -16,4 +16,5 @@
 | 2026-11-30 | Manual annotation effort is estimated from the 20-frame pilot at about 2.5 min per frame (A 3.1, B 2.0, C 1.8, D 3.1), i.e. about 5.3 h for the remaining 125 frames. To fit the time limit, I will manually annotate 40 more training frames (about 1.7 h) instead of all of them, giving 60 reviewed frames in total (A 13, B 13, C 17, D 17). |
 | 2026-11-30 | Only reviewed (corrected) frames will be used for training; frames that were not reviewed and still contain raw v0 boxes will be excluded. | Raw v0 has systematic errors (missed small vehicles in A, scooters and false positives in C and D); training on them would copy the errors. |
 | 2026-12-01 | Annotation of the training frames is completed and v1 is exported from CVAT (YOLO 1.1) to `labels/v1/`. Only the 60 reviewed frames (listed in the corrections log) will be used for training. | Rule 2: v0 saved unchanged, v1 is the corrected version. Unreviewed frames still contain raw v0 boxes. |
-
+Eval clip = Pexels 16808876: real oblique traffic footage; covers both distance bands via per-box pixel size; chosen before any model results (following Rule 1).
+Dropped Pexels 32179597 and "eval - wrong": synthetic-looking, constant height, ~6 cars.
