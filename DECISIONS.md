@@ -18,3 +18,7 @@
 | 2026-12-01 | Annotation of the training frames is completed and v1 is exported from CVAT (YOLO 1.1) to `labels/v1/`. Only the 60 reviewed frames (listed in the corrections log) will be used for training. | Rule 2: v0 saved unchanged, v1 is the corrected version. Unreviewed frames still contain raw v0 boxes. |
 Eval clip = Pexels 16808876: real oblique traffic footage; covers both distance bands via per-box pixel size; chosen before any model results (following Rule 1).
 Dropped Pexels 32179597 and "eval - wrong": synthetic-looking, constant height, ~6 cars.
+Eval c3 has only 6 GT boxes in 200–400 m (42 of 47 far v0 boxes were cyclists/false positives). Per rule 4, added second eval clip Pexels 16808869 (c2, cars ≈45–50 px in 4K ≈ 220–270 m). Decision based on label coverage, before any detector results.
+
+
+
