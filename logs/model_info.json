@@ -1,0 +1,11 @@
+{
+ "final_params": 405115,
+ "baseline_yolo11n_params": 2590035,
+ "depth_multiple": 0.5,
+ "width_multiple": 0.07,
+ "tile": 1280,
+ "epochs": 120,
+ "val_mAP50_tiles(train-clip val, not eval)": 0.6426725203605542,
+ "train_frames": 48,
+ "val_frames": 12
+}
