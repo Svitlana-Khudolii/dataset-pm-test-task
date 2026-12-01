@@ -23,8 +23,8 @@
 | 3 | train C | top-down? | 3840x2160 | 16:9 | 23.98 | 16.9 | 83 | 17 |
 | 4 | train D | top-down | 3840x2160 | 16:9 | 29.97 | 24.5 | 122 | 17 |
 | 5 | eval | top-down | 2160x3840 | 9:16 | 30	| 30.6 | 153 | N/A |
-| 6 | eval c3 | oblique, near band | 2160x3840 | 9:16 | 23.98	| 16.7 | 84 | 30 |
-| 7 | eval c2 | oblique, far band | 2160x3840 | 9:16 | 23.98	| 15.7	| 78 | 20 |
+| 6 | eval c3 | oblique, near band | 3840x2160 | 16:9 | 23.98	| 16.7 | 84 | 30 |
+| 7 | eval c2 | oblique, far band | 3840x2160 | 16:9 | 23.98	| 15.7	| 78 | 20 |
 
 **Resolution**, original FPS, and duration were read with `ffprobe` (part of ffmpeg) using scripts written with Claude.
 **Aspect ratio** is width divided by height.
