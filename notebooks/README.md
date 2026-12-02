@@ -7,5 +7,6 @@ Run order (Colab for 01–04 and 06, Kaggle GPU for 05):
 4. `04_split_v1_reviewed.ipynb` – keeps only the reviewed frames (v1_reviewed).
 5. `05_train_detector_kaggle.ipynb` – trains the 405k-parameter detector from scratch.
 6. `06_eval_metrics.ipynb` – eval metrics by distance band (run once, conf 0.25, IoU 0.5).
+7. `07_demo_video.ipynb` – demo video: human ground truth (left) vs model prediction (right) on the 30 labelled eval frames of clip c3 (conf 0.25, same settings as the eval).
 
 Human correction between steps 1–3 and 4 was done in CVAT.
