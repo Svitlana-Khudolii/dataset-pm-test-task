@@ -163,18 +163,19 @@ Eval frames with predictions vs ground truth are in [docs/eval_frames/](docs/eva
 
 ## 7. What I would do next
 
-1. Label more scene types (oblique, different altitudes): at least 300 reviewed frames, with a second DQA reviewer checking 10 %.
-2. Fine-tune a small pretrained detector instead of training from scratch (re-count parameters), with stronger scale augmentation and a far-band training subset.
+1. Validate labeling approach (object types and min size) with Product manager and ML engineers to match real-life use cases.
+2. Label more scene types (oblique, different altitudes, day/night/twilight): at least 300 reviewed frames, with a second DQA reviewer checking 10 %.
+3. Fine-tune a small pretrained detector instead of training from scratch, with a far-band training subset.
 
 ## 8.AI use
 
-I used Claude AI assistant throughout the task as a brainstorming partner and guide through the unknown elements: it wrote the notebooks and helped draft documents. I did the manual labelling, ran the notebooks, finalised the documents, and approved every suggested option.
+I used the Claude AI assistant throughout the task as a brainstorming partner and guide through the unknown elements; it wrote the notebooks and helped draft documents. I did the manual labelling, ran the notebooks, finalised the documents, and approved every suggested option.
 
 ## 9. Deliverables (GitHub repo)
 
-- **Code:** [src/](src) (frame extraction, manifest) and [notebooks/](notebooks) (v0 pre-labels, training, evaluation)
+- **Code:** [src](https://github.com/Svitlana-Khudolii/dataset-pm-test-task/tree/main/src) (frame extraction, manifest) and [notebooks](https://github.com/Svitlana-Khudolii/dataset-pm-test-task/tree/main/notebooks) (v0 pre-labels, training, evaluation)
 - **README:** [README.md](README.md) (metrics table in section 6; table also in [logs/metrics_by_band.csv](logs/metrics_by_band.csv))
 - **Eval frames, predictions vs ground truth:** [docs/eval_frames/](docs/eval_frames/)
-- **Demo video on the eval clip:** N/A (not made, see section 8)
+- **Demo video on the eval clip:** TBA
 - **Weights:** [weights/best.pt](weights/best.pt), model details in [logs/model_info.json](logs/model_info.json)
   
