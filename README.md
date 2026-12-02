@@ -176,6 +176,6 @@ I used the Claude AI assistant throughout the task as a brainstorming partner an
 - **Code:** [src](https://github.com/Svitlana-Khudolii/dataset-pm-test-task/tree/main/src) (frame extraction, manifest) and [notebooks](https://github.com/Svitlana-Khudolii/dataset-pm-test-task/tree/main/notebooks) (v0 pre-labels, training, evaluation)
 - **README:** [README.md](README.md) (metrics table in section 6; table also in [logs/metrics_by_band.csv](logs/metrics_by_band.csv))
 - **Eval frames, predictions vs ground truth:** [docs/eval_frames/](docs/eval_frames/)
-- **Demo video on the eval clip:** TBA
+- **Demo video on the eval clip:** [demo] (https://drive.google.com/file/d/1jWPwsZVyvsTNobJ9lgEq8fjGYd9LUfE7/view?usp=drive_link) (ground truth vs prediction, eval clip c3, 30 labelled frames)
 - **Weights:** [weights/best.pt](weights/best.pt), model details in [logs/model_info.json](logs/model_info.json)
   
